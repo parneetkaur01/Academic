@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Academic – Online Bildung</title>
+  <style>
+    /* Allgemein */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    }
+
+    body {
+      line-height: 1.6;
+      color: #333;
+      background: #f9f9f9;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+      text-align: center;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #0066cc, #00aaff);
+      color: white;
+      padding: 50px 20px;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      margin-top: 10px;
+    }
+
+    /* Einleitung */
+    .intro {
+      padding: 50px 20px;
+      background: #ffffff;
+      border-bottom: 1px solid #eee;
+    }
+
+    .intro h2 {
+      font-size: 2rem;
+      margin-bottom: 15px;
+      color: #0066cc;
+    }
+
+    .intro p {
+      font-size: 1.1rem;
+      max-width: 800px;
+      margin: auto;
+      color: #444;
+    }
+
+    /* Hero */
+    .hero {
+      background: #eef6fa;
+      padding: 50px 20px;
+    }
+
+    .hero h2 {
+      font-size: 2rem;
+      margin-bottom: 10px;
+      color: #0066cc;
+    }
+
+    /* Kurse */
+    .kurse {
+      padding: 60px 20px;
+    }
+
+    .kurse h2 {
+      font-size: 2rem;
+      margin-bottom: 30px;
+    }
+
+    .cards {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      overflow: hidden;
+      width: 300px;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-10px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 20px;
+    }
+
+    .card-content h3 {
+      color: #0066cc;
+      margin-bottom: 10px;
+    }
+
+    /* Kontakt */
+    .contact {
+      padding: 60px 20px;
+      background: #eef6fa;
+    }
+
+    .contact h2 {
+      font-size: 2rem;
+      margin-bottom: 20px;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+      max-width: 500px;
+      margin: auto;
+    }
+
+    form input, form textarea {
+      padding: 12px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+
+    form button {
+      background: #0066cc;
+      color: white;
+      border: none;
+      padding: 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-size: 1rem;
+      transition: background 0.3s ease;
+    }
+
+    form button:hover {
+      background: #005bb5;
+    }
+
+    /* Footer */
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <h1>Academic</h1>
+      <p>Deine Plattform für moderne Online-Bildung</p>
+    </div>
+  </header>
+
+  <!-- Einleitung -->
+  <section class="intro">
+    <div class="container">
+      <h2>Willkommen bei Academic</h2>
+      <p>
+        Wir glauben daran, dass Bildung für alle zugänglich, flexibel und spannend sein sollte. 
+        Deshalb bieten wir eine moderne Lernplattform, die dir ermöglicht, neue Fähigkeiten zu entwickeln – 
+        egal ob du in die Welt der Programmierung einsteigen, Daten analysieren oder eine neue Sprache lernen möchtest.  
+        Lerne in deinem eigenen Tempo, mit praxisnahen Übungen und interaktiven Inhalten.
+      </p>
+    </div>
+  </section>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="container">
+      <h2>Flexibel, interaktiv & für alle zugänglich</h2>
+      <p>Ob Programmierung, Datenanalyse oder Sprachen – bei uns findest du die passenden Kurse.</p>
+    </div>
+  </section>
+
+  <!-- Kurse -->
+  <section class="kurse">
+    <div class="container">
+      <h2>Unsere beliebtesten Kurse</h2>
+      <div class="cards">
+        <!-- Karte 1 -->
+        <div class="card">
+          <img src="https://images.pexels.com/photos/270360/pexels-photo-270360.jpeg" alt="Webentwicklung">
+          <div class="card-content">
+            <h3>💻 Webentwicklung</h3>
+            <p>Lerne HTML, CSS & JavaScript und baue deine erste professionelle Webseite.</p>
+          </div>
+        </div>
+        <!-- Karte 2 -->
+        <div class="card">
+          <img src="https://images.pexels.com/photos/669610/pexels-photo-669610.jpeg" alt="Datenanalyse">
+          <div class="card-content">
+            <h3>📊 Datenanalyse</h3>
+            <p>Starte mit Python, Excel & Visualisierung und entdecke die Welt der Daten.</p>
+          </div>
+        </div>
+        <!-- Karte 3 -->
+        <div class="card">
+          <img src="https://images.pexels.com/photos/414422/pexels-photo-414422.jpeg" alt="Sprachen lernen">
+          <div class="card-content">
+            <h3>🌍 Sprachen lernen</h3>
+            <p>Verbessere deine Englischkenntnisse mit praxisnahen Übungen und Live-Kursen.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Kontakt -->
+  <section class="contact">
+    <div class="container">
+      <h2>Kontakt</h2>
+      <form>
+        <input type="text" placeholder="Dein Name" required>
+        <input type="email" placeholder="Deine E-Mail" required>
+        <textarea placeholder="Deine Nachricht" required></textarea>
+        <button type="submit">Absenden</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Academic – Online Bildung | Erstellt mit ❤️</p>
+  </footer>
+</body>
+</html>
